@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application rules
+- Store six workspace entity types as uniform records with validated JSON details; this permits shared CRUD while preserving domain-specific fields.
+- Public sample records are immutable and ownerless; authenticated mutations affect only owner-scoped copies, so demos never expose private uploads.
+- Load seed data through a public read-only server function and merge authenticated browser reads by source ID; SSR never needs an auth session.
+- Keep Leaflet behind a lazy client-only boundary and all analysis explicitly simulated; there is no connected vision or autonomous deployment service.
+- Derive priority and resource recommendations from pure, tested functions; recommendations never trigger real emergency dispatch.
